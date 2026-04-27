@@ -1,0 +1,5 @@
+#mudcm_case_updates .widefat,
+#mudcm_patient_details .widefat,
+#mudcm_medical_details .widefat {
+  margin-top: 4px;
+}
